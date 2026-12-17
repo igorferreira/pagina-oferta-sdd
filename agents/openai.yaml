@@ -1,0 +1,4 @@
+interface:
+  display_name: "Página de Oferta com SDD"
+  short_description: "Crie uma vitrine pública fiel ao seu sistema"
+  default_prompt: "Use $pagina-oferta-sdd para criar a página /oferta deste sistema com jornada, telas comentadas e critérios de aceite."
